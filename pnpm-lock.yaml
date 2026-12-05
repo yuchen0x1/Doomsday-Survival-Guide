@@ -115,8 +115,8 @@ importers:
         version: link:../web
     devDependencies:
       '@capacitor/android':
-        specifier: ^6.2.3
-        version: 6.2.3(@capacitor/core@6.2.3)
+        specifier: ^6.2.4
+        version: 6.2.4(@capacitor/core@6.2.3)
       '@capacitor/cli':
         specifier: ^6.2.3
         version: 6.2.3(patch_hash=f4856ad0a0e4de9488ccf2a6c700ae10f369df5ea35343209e6fe6a021ea4fed)(supports-color@10.2.2)
@@ -800,8 +800,8 @@ packages:
   '@borewit/text-codec@0.2.3':
     resolution: {integrity: sha512-49CycTz1aAZmvFcwkeFyhud1HUmRIB5Tabf7ALV+VA4Iu85MTfz2cUwzPagMFAdVBvrWdkCxG67I30tUwwpKsw==}
 
-  '@capacitor/android@6.2.3':
-    resolution: {integrity: sha512-1x7HUUy5XdQUmAwkMcI8qz0pAmSDXGHVq0XVdCvFswqbE74VGxRuGeo7hUGcgQUWkmqXkVWzMSlAm3Z8NrmQjA==}
+  '@capacitor/android@6.2.4':
+    resolution: {integrity: sha512-0rNdEkBMus/Fkx27b1apKaJhZfO/BgUOOLQo0F2ezE3gWIOESbvWw7YHJB6VDnttIPG5e+QRN8QxLWmdGgI9rA==}
     peerDependencies:
       '@capacitor/core': ^6.2.0
 
@@ -1290,9 +1290,6 @@ packages:
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [win32]
-
-  '@rolldown/pluginutils@1.0.1':
-    resolution: {integrity: sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==}
 
   '@rolldown/pluginutils@1.1.1':
     resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
@@ -4356,7 +4353,7 @@ snapshots:
 
   '@borewit/text-codec@0.2.3': {}
 
-  '@capacitor/android@6.2.3(@capacitor/core@6.2.3)':
+  '@capacitor/android@6.2.4(@capacitor/core@6.2.3)':
     dependencies:
       '@capacitor/core': 6.2.3
 
@@ -4803,8 +4800,6 @@ snapshots:
 
   '@rolldown/binding-win32-x64-msvc@1.2.19':
     optional: true
-
-  '@rolldown/pluginutils@1.0.1': {}
 
   '@rolldown/pluginutils@1.1.1': {}
 
@@ -6520,7 +6515,7 @@ snapshots:
   rolldown@1.2.19:
     dependencies:
       '@oxc-project/types': 0.156.0
-      '@rolldown/pluginutils': 1.0.1
+      '@rolldown/pluginutils': 1.1.1
     optionalDependencies:
       '@rolldown/binding-android-arm-eabi': 1.2.19
       '@rolldown/binding-android-arm64': 1.2.19
