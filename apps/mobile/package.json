@@ -20,7 +20,7 @@
     "@capacitor/android": "^6.2.4",
     "@capacitor/cli": "^6.2.3",
     "@capacitor/core": "^6.2.3",
-    "@capacitor/ios": "^6.2.3",
+    "@capacitor/ios": "^6.2.4",
     "typescript": "^5.9.3"
   }
 }
